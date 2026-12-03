@@ -16,7 +16,7 @@ My research interest **always lies in interesting questions/problems**. Most rec
 
 Before joining Rutgers, I received my B.S. in Computer Science from Lanzhou University, where I worked with Prof. [Yonggang Lu](https://www.researchgate.net/profile/Yonggang-Lu) on community detection. I also worked with Prof. [Fajie Yuan](https://fajieyuan.github.io/) at Westlake University on building protein language model to predict the 3D structure of protein.
 
-I love sharing my thoughts and experiences doing CS PhD in US in Rednote(小红书), I have around 1.6K followers (My rednote ID is **秋牧（猫，LLM，quantum）**)
+I love sharing my thoughts and experiences doing CS PhD in US in Rednote (小红书, one of the most influential quality content sharing media in China), I have around 1.6K followers (My rednote ID is **秋牧（猫，LLM，quantum）**)
 
 [![Google Scholar Citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjiakanglee%2Fjiakanglee.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json&logo=googlescholar&label=Citations&color=4285F4)](https://scholar.google.com/citations?user=FVJO7aAAAAAJ&hl=en)
 
