@@ -10,7 +10,7 @@ redirect_from:
 
 ## About Me
 
-I am a 3-rd year Computer Science Ph.D. student at [Rutgers University](https://www.rutgers.edu/). I'm looking for an **internship starting 2027 Summer** to make some impacts in industry. Previously I was fortunate to be advised by Prof. [Eddy Z. Zhang](https://people.cs.rutgers.edu/zz124/).
+I am a 3-rd year Computer Science Ph.D. student at [Rutgers University](https://www.rutgers.edu/). I'm looking for an **internship starting 2027 Summer**. Previously I was fortunate to be advised by Prof. [Eddy Z. Zhang](https://people.cs.rutgers.edu/zz124/).
 
 I'm here to play earth online, I value **funniness** for playing everything, why not **explore a variety of interesting topics before diving so so deep in one area**. So my research interest **always lies in interesting questions/problems**. Most recently, I have explored LLM reasoning **[EMNLP2026](https://arxiv.org/abs/2606.00726)** , **[ICML2026@ai4math](https://icml.cc/virtual/2026/82449)** and quantum computing architecture in NISQ era **[ISCA2025](https://dl.acm.org/doi/10.1145/3695053.3731065)**, **[ASPLOS2027](https://arxiv.org/abs/2606.00982)**. 
 
@@ -29,7 +29,7 @@ Before joining Rutgers, I received my B.S. in Computer Science from Lanzhou Univ
 ## News
 - **Nov. 2026:** Preparing two first (including one co) author papers on Post-training to ICML2027.
   
-- **Nov. 2026:** Submitting one co-first author paper on latent quantization to CVPR2027.
+- **Nov. 2026:** Submitted one co-first author paper on latent quantization to CVPR2027.
 
 - **Oct. 2026:** Collaborating with Professor [Mario Szegedy](https://people.cs.rutgers.edu/~szegedy/homepage.html) on solving theoretical problems in the intersection of AI/Quantum/Game.
 
@@ -174,7 +174,7 @@ Research areas: quantum computing systems, compiler optimization, and large lang
 
 ## Beyond Research
 
-Outside research, I enjoy competitive MOBA games like DOTA and AOV, singing, and community building. I love sharing my thoughts and experiences in Rednote.
+Outside research, I enjoy competitive MOBA games like DOTA and AOV, singing, and community building. I love sharing my thoughts and experiences in Rednote, I have around 1.6K followers (My rednote ID is **秋牧（猫，LLM，quantum）**).
 
 I am the founder of the [Lanzhou University Flyer organization](https://lzufly.github.io/), a student-led organization that connects current students with alumni and shares information about graduate study, career development, and international opportunities.
 
