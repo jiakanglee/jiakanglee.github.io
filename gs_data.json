@@ -17,17 +17,18 @@
   ],
   "email_domain": "@rutgers.edu",
   "homepage": "https://jiakanglee.github.io/",
-  "citedby": 299,
-  "citedby5y": 297,
-  "hindex": 6,
-  "hindex5y": 6,
+  "citedby": 303,
+  "citedby5y": 301,
+  "hindex": 7,
+  "hindex5y": 7,
   "i10index": 4,
   "i10index5y": 4,
   "cites_per_year": {
     "2023": 2,
     "2024": 33,
     "2025": 105,
-    "2026": 153
+    "2026": 157,
+    "2027": 3
   },
-  "updated": "2027-01-01T16:14:21.858916+00:00"
+  "updated": "2027-01-02T14:57:49.241543+00:00"
 }
